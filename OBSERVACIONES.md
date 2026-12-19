@@ -59,3 +59,4 @@ Reglas de decisión (las aplica el gancho Stop antes de cerrar):
 - 2026-12-19 19:45 · juntar fuentes · Lista de precios de Washington (Electro Tape, cintas) comparada con Colombia: Gmail + Homecenter + Mercado Libre + tipo de cambio · Gmail, homecenter.com.co, mercadolibre.com.co, Twelve Data
 - 2026-12-19 19:55 · decisión · Martin: la lista de cintas es para Izodekor y la vende Washington; choca con 'no comprar inventario' del plan del 17-dic · chat, Gmail
 - 2026-12-19 20:00 · decisión · Martin: las cintas las paga Washington solo · chat
+- 2026-12-19 20:05 · corrección · Martin: Washington no pone la plata, tiene la venta (comprador). Corregido en la memoria · chat
