@@ -57,3 +57,4 @@ Reglas de decisión (las aplica el gancho Stop antes de cerrar):
 03-11-2026 11:40 · corrección · el correo a la auditora rebotó por dirección mal escrita; antes de mandar a un tercero, copiar la dirección del último correo que ese tercero mandó · Gmail, aviso de NEIS
 04-11-2026 07:15 · pedido repetido · Martin mandó otro reel (7 repositorios para agentes); el 4-nov yt-dlp sí lo bajó y leer_reel.py sacó texto y grilla · Instagram, yt-dlp, Firecrawl
 - 2026-12-19 19:45 · juntar fuentes · Lista de precios de Washington (Electro Tape, cintas) comparada con Colombia: Gmail + Homecenter + Mercado Libre + tipo de cambio · Gmail, homecenter.com.co, mercadolibre.com.co, Twelve Data
+- 2026-12-19 19:55 · decisión · Martin: la lista de cintas es para Izodekor y la vende Washington; choca con 'no comprar inventario' del plan del 17-dic · chat, Gmail
