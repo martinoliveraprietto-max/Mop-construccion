@@ -62,3 +62,4 @@ Reglas de decisión (las aplica el gancho Stop antes de cerrar):
 - 2026-12-19 20:05 · corrección · Martin: Washington no pone la plata, tiene la venta (comprador). Corregido en la memoria · chat
 - 2026-12-19 20:10 · decisión · Martin: el comprador de cintas paga antes · chat
 - 2026-12-19 20:15 · pedido · Martin pidió mandarle a Washington un correo con lo trabajado (cintas); borrador en Gmail, espera el mandalo · chat, Gmail
+- 2026-12-19 20:20 · corrección · Martin: a Washington se le escribe a su Gmail, no a la dirección de la empresa. Correo de cintas enviado · chat, Gmail
